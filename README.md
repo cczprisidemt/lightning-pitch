@@ -1,5 +1,7 @@
 # 闪电绿茵 · Lightning Pitch
 
+**▶ [Play online](https://cczprisidemt.github.io/lightning-pitch/game/)** — runs in your browser, no install.
+
 A top-down 5v5 arcade soccer game in vanilla JavaScript and Canvas — no dependencies, no build step.
 
 ![Match](screenshots/2-match.jpg)
